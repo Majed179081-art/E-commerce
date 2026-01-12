@@ -358,7 +358,7 @@ export const fallbackCache = {
       "ratings_number": "0",
       "price": "150",
       "discount": "30",
-      "stock": 11,
+      "stock": 5,
       "About": "Voluptatem suscipit reprehenderit veniam error ea molestiae.",
       "status": "published",
       "created_at": "2025-11-05T23:29:53.000000Z",
